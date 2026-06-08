@@ -1,0 +1,32 @@
+# === Python Artifacts ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.elc
+.pytest_cache/
+
+# === Environments & Package Managers ===
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# === Data & Large Tensors ===
+# Add your local MRI dataset folders here to prevent pushing massive files
+data/
+datasets/
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.npz
+
+# === IDE & OS Specific Files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
